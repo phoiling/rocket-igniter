@@ -1,0 +1,72 @@
+ERC report (2026-11-29T18:31:14, Encoding UTF8)
+Report includes: Errors, Exclusions
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(1550 mils, 5250 mils): Symbol U2 Pin 12 [GPIO0/ADC1_CH0/XTAL_32K_P, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(1550 mils, 5350 mils): Symbol U2 Pin 13 [GPIO1/ADC1_CH1/XTAL_32K_N, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(2200 mils, 3500 mils): Symbol P1 Pin SH [SHIELD, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3100 mils, 2500 mils): Symbol P1 Pin A7 [D-, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3100 mils, 2700 mils): Symbol P1 Pin A6 [D+, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 5250 mils): Symbol U2 Pin 31 [GPIO21/U0TXD, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 5350 mils): Symbol U2 Pin 30 [GPIO20/U0RXD, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 5550 mils): Symbol U2 Pin 27 [GPIO19/USB_D+, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 5650 mils): Symbol U2 Pin 26 [GPIO18/USB_D-, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6050 mils): Symbol U2 Pin 5 [GPIO2/ADC1_CH2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6150 mils): Symbol U2 Pin 6 [GPIO3/ADC1_CH3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6350 mils): Symbol U2 Pin 19 [GPIO5/ADC2_CH0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6450 mils): Symbol U2 Pin 20 [GPIO6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6550 mils): Symbol U2 Pin 21 [GPIO7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6650 mils): Symbol U2 Pin 22 [GPIO8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6750 mils): Symbol U2 Pin 23 [GPIO9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3750 mils, 6850 mils): Symbol U2 Pin 16 [GPIO10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(4750 mils, 2200 mils): Symbol U1 Pin 7 [~{CHRG}, Open collector, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(4750 mils, 2300 mils): Symbol U1 Pin 6 [~{STDBY}, Open collector, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(5550 mils, 2200 mils): Symbol U1 Pin 1 [TEMP, Input, Line]
+
+ ** ERC messages: 20  Errors 20  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

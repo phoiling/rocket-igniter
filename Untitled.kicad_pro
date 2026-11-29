@@ -648,7 +648,7 @@
         "uuid": "01cccc3e-5ec8-418c-8052-a8cfba730c74"
       }
     ],
-    "used_designators": "C1-2,R1-3,BT1,U1-3,P1",
+    "used_designators": "J1,SW1,Q1,C1-3,R1-6,#FLG1-2,BT1,LiPo1S2000mAh1-2,U1-3,P1",
     "variants": []
   },
   "sheets": [
